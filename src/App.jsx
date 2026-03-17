@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import SingleBlog from './singleBlog'
+import SingleBlog from './SingleBlog'
 import Blogs from './Blogs'
 import { Route, Routes } from 'react-router-dom'
 import './App.css'
